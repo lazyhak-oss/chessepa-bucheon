@@ -1,27 +1,7 @@
 {
- "updated": "2026-11-28",
+ "updated": "2026-11-29",
  "source": "https://www.chessqueen.kr/",
  "events": [
-  {
-   "start": "2026-11-28",
-   "end": "2026-11-30",
-   "region": "경기",
-   "kind": "스탠다드",
-   "name": "제1회 슥슥이체스클럽 스탠다드 오픈",
-   "target": "레이팅 제한 없음 · FIDE ID 필수 · 최대 56명(미보유 최대 10명)",
-   "deadline": "",
-   "url": "https://www.chessqueen.kr/3ed27f52-bbd5-8146-8a51-e4fcfac324c5"
-  },
-  {
-   "start": "2026-11-29",
-   "end": "2026-11-29",
-   "region": "인천",
-   "kind": "블리츠",
-   "name": "제2회 연수구청장배 체스대회",
-   "target": "FIDE ID 필수 · 오픈 / 유스 U08·U10·U12 · 선착순 60명",
-   "deadline": "",
-   "url": "https://www.chessqueen.kr/41527f52-bbd5-812b-a151-c377cc8221e7"
-  },
   {
    "start": "2026-12-05",
    "end": "2026-12-05",
@@ -91,6 +71,26 @@
    "target": "초등 1~3학년·중고등/성인 / 초심자, 기존 체스대회 1위 수상자 참가 제한",
    "deadline": "2026-12-06",
    "url": "https://www.chessqueen.kr/40527f52-bbd5-8116-894c-e5627c1c99e7"
+  },
+  {
+   "start": "2026-12-20",
+   "end": "2026-12-20",
+   "region": "경기",
+   "kind": "래피드",
+   "name": "2026 용인특례시체스연맹 클럽리그 대회(5차) · 왕중왕전",
+   "target": "유치부·초등부·중고등부 · 타 대회 챔피언 및 순위 입상자 참가 불가",
+   "deadline": "2026-12-13",
+   "url": "https://www.chessqueen.kr/40527f52-bbd5-81fa-93b9-e5e4ee0d50d6"
+  },
+  {
+   "start": "2026-12-20",
+   "end": "2026-12-20",
+   "region": "경기",
+   "kind": "래피드",
+   "name": "제4회 전국 체스연맹 회장배 올림피아드",
+   "target": "유치부 · 초등부 · 일반부(중·고등·일반 포함)",
+   "deadline": "2026-12-10",
+   "url": "https://www.chessqueen.kr/3fd27f52-bbd5-8146-89b6-c039fba42fac"
   }
  ]
 }
