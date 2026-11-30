@@ -775,3 +775,16 @@ a.icon-btn--sm:hover { color: var(--orange-ink); }
 [data-slides] { position: relative; }
 .hero-bar-photo[data-slides] > img { position: absolute; inset: 0; width: 100%; height: 100%; object-fit: cover; }
 .feature-media[data-slides] > img { position: absolute; inset: 12px; width: calc(100% - 24px); height: calc(100% - 24px); }
+
+/* 마우스를 올리면 둥근 아이콘에 불이 켜진다: 따뜻한 주황 빛이 안에서 번지고 밖으로 은은하게 퍼진다 */
+.icon-btn, .hub-ico { transition: box-shadow .35s ease, color .35s ease, background-color .35s ease; }
+.icon-btn .icon, .hub-ico .icon { transition: filter .35s ease; }
+:is(.icon-btn:hover, .icon-btn:focus-visible, .class-card:hover > .card-icon, .quotes li:hover .card-icon, tr:hover .icon-btn--sm, .hub-list li:hover .hub-ico):not(.trial-card .icon-btn) {
+  color: var(--orange);
+  background-color: #fff7ef;
+  box-shadow: var(--raise-sm), inset 0 0 12px rgb(255 170 90 / .55), 0 0 22px 6px rgb(230 84 22 / .28);
+}
+:is(.icon-btn:hover, .icon-btn:focus-visible, .class-card:hover > .card-icon, .quotes li:hover .card-icon, tr:hover .icon-btn--sm, .hub-list li:hover .hub-ico):not(.trial-card .icon-btn) .icon {
+  filter: drop-shadow(0 0 3px rgb(255 140 60 / .9));
+}
+.trial-card:hover .icon-btn { box-shadow: var(--raise-sm), 0 0 24px 6px rgb(230 84 22 / .4); }
