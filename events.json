@@ -1,5 +1,5 @@
 {
- "updated": "2026-11-29",
+ "updated": "2026-11-30",
  "source": "https://www.chessqueen.kr/",
  "events": [
   {
@@ -73,6 +73,16 @@
    "url": "https://www.chessqueen.kr/40527f52-bbd5-8116-894c-e5627c1c99e7"
   },
   {
+   "start": "2026-12-19",
+   "end": "2026-12-20",
+   "region": "경기",
+   "kind": "스탠다드",
+   "name": "제4회 슥슥이체스클럽 스탠다드 토너먼트",
+   "target": "FIDE ID 필수 · 최대 56명(레이팅 미보유 최대 14명) · 1일 참가 가능",
+   "deadline": "",
+   "url": "https://www.chessqueen.kr/42727f52-bbd5-81c1-9bd4-f7e68dfc22aa"
+  },
+  {
    "start": "2026-12-20",
    "end": "2026-12-20",
    "region": "경기",
@@ -81,16 +91,6 @@
    "target": "유치부·초등부·중고등부 · 타 대회 챔피언 및 순위 입상자 참가 불가",
    "deadline": "2026-12-13",
    "url": "https://www.chessqueen.kr/40527f52-bbd5-81fa-93b9-e5e4ee0d50d6"
-  },
-  {
-   "start": "2026-12-20",
-   "end": "2026-12-20",
-   "region": "경기",
-   "kind": "래피드",
-   "name": "제4회 전국 체스연맹 회장배 올림피아드",
-   "target": "유치부 · 초등부 · 일반부(중·고등·일반 포함)",
-   "deadline": "2026-12-10",
-   "url": "https://www.chessqueen.kr/3fd27f52-bbd5-8146-89b6-c039fba42fac"
   }
  ]
 }
