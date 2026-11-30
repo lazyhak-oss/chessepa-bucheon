@@ -803,3 +803,23 @@ a.icon-btn--sm:hover { color: var(--orange-ink); }
 .drawer-nav a, .drawer-cta { border-radius: calc(var(--radius-lg) - 16px); }
 /* 원장 카드(반지름 32): 사진은 카드 옆선에서 24 안쪽 → 반지름 8 */
 .profile-photo { border-radius: calc(var(--radius-lg) - 24px); }
+
+/* 버튼 안 글자·아이콘을 가운데로: 가로는 항상 가운데, 세로는 글자 모양의 가운데에 맞춘다.
+   Pretendard·Ibrand 글자는 줄 상자 안에서 2px 위에 놓여, 윗여백을 2px 늘리고 아랫여백을 2px 줄여
+   버튼 크기는 그대로 둔 채 글자만 2px 내린다. 선 아이콘(SVG)은 이미 정가운데라 건드리지 않는다 */
+.btn, .chip, .icon-btn, .menu-btn { justify-content: center; text-align: center; }
+.btn { padding-block: 18px 14px; }
+.btn--sm { padding-block: 12px 8px; }
+.nav .btn--sm { padding-block: 4px 0; }   /* 높이 40 고정 */
+.nav a { padding-block: 10px 6px; }
+.chip { padding-block: 12px 8px; }
+.icon-btn { padding: 0; }
+.icon-btn:not(:has(svg)) { padding-top: 4px; } /* ×, ← 같은 글자 아이콘 */
+/* 휴대폰 상단 막대: 로고(224)+간격+메뉴 버튼(48)이 막대보다 넓어 둥근 메뉴 버튼이 찌그러지던 것을 막는다 */
+.menu-btn { flex: none; }
+@media (max-width: 768px) { .header-bar { gap: 16px; } }
+/* 좁은 휴대폰(420 이하): 머리 로고 글자가 메뉴 버튼에 닿지 않게 왕관 마크와 간격을 조금 줄인다 */
+@media (max-width: 420px) {
+  .header-bar .logo-mark { width: 52px; }
+  .header-bar .logo { column-gap: 10px; }
+}
