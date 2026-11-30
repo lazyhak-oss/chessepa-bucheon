@@ -41,13 +41,19 @@
     const list = albums[el.dataset.album];
     if (!Array.isArray(list)) return;
     const items = list.filter((a) => a && okUrl(a.url));
-    if (!items.length) { el.style.display = 'none'; return; }
+    // 옆으로 넘기는 줄(slider-track)은 사진마다 칸으로 감싸고(다 지우면 사진 줄째 숨김), 겹쳐 바뀌는 칸(data-slides)은 사진만 넣는다
+    const strip = el.classList.contains('slider-track');
+    if (!items.length) { (strip ? el.closest('.slider') || el : el).style.display = 'none'; return; }
     el.replaceChildren(...items.map((a, i) => {
       const img = document.createElement('img');
       img.src = a.url;
       img.alt = typeof a.caption === 'string' && a.caption ? a.caption : '더체스EPA 사진';
-      if (i) img.loading = 'lazy'; else img.className = 'is-on';
-      return img;
+      if (i || strip) img.loading = 'lazy'; else img.className = 'is-on';
+      if (!strip) return img;
+      const box = document.createElement('div');
+      box.className = 'feature-media';
+      box.append(img);
+      return box;
     }));
   });
 
