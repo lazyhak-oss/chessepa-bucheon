@@ -768,8 +768,8 @@ a.icon-btn--sm:hover { color: var(--orange-ink); }
 .logo-mark { grid-row: 1 / 3; width: 72px; aspect-ratio: 333 / 200; display: grid; transition: filter .35s ease; }
 /* 안쪽 칸이 왕관 모양(마스크), 바깥 칸에 불빛(filter)을 준다. 마스크와 불빛을 한 칸에 주면 불빛이 잘린다 */
 .logo-mark > span { background-color: currentColor; -webkit-mask: url(images/logo-crown.png) center / contain no-repeat; mask: url(images/logo-crown.png) center / contain no-repeat; transition: background-color .35s ease; }
-.logo:hover .logo-mark > span, .logo:focus-visible .logo-mark > span { background-color: var(--orange); }
-.logo:hover .logo-mark, .logo:focus-visible .logo-mark { filter: drop-shadow(0 0 3px rgb(255 140 60 / .9)) drop-shadow(0 0 6px rgb(255 170 90 / .55)) drop-shadow(0 0 14px rgb(230 84 22 / .28)); } /* 둥근 아이콘 불빛과 같은 세 색 */
+.logo:hover .logo-mark > span, .logo:focus-visible .logo-mark > span { background-color: #ffe0c2; } /* 불 켜진 둥근 아이콘의 바탕처럼 밝은 살구빛 */
+.logo:hover .logo-mark, .logo:focus-visible .logo-mark { filter: drop-shadow(0 0 1.5px rgb(255 140 60 / .95)) drop-shadow(0 0 6px rgb(255 170 90 / .7)) drop-shadow(0 0 14px rgb(230 84 22 / .3)); } /* 둥근 아이콘 불빛과 같은 색 */
 /* 바닥 로고: 왕관을 크게, 글자는 그 아래로 */
 .site-footer .logo { grid-template-columns: auto; justify-items: start; }
 .site-footer .logo-en, .site-footer .logo-ko { grid-column: 1; }
@@ -791,3 +791,15 @@ a.icon-btn--sm:hover { color: var(--orange-ink); }
   filter: drop-shadow(0 0 3px rgb(255 140 60 / .9));
 }
 .trial-card:hover .icon-btn { box-shadow: var(--raise-sm), 0 0 24px 6px rgb(230 84 22 / .4); }
+
+/* 동심 모서리: 둥근 판 안에 가까이 든 칸·버튼은 바깥 모서리와 같은 중심을 쓴다.
+   안쪽 반지름 = 바깥 반지름 - 간격. 간격이 바깥 반지름만큼 크면 안쪽은 제 모양(알약·원)을 그대로 둔다
+   (상담 배너 안 버튼, 카드 모서리의 원 아이콘이 그렇다) */
+/* 상단 메뉴 막대(높이 64, 알약 반지름 32): 버튼을 높이 40으로 두고 위·아래·오른쪽 간격을 12로 맞춘다 → 버튼 반지름 20 */
+.header-bar { padding-right: 12px; }
+.nav .btn--sm { height: 40px; padding-block: 0; }
+@media (max-width: 1100px) { .header-bar { padding-right: 8px; } } /* 둥근 메뉴 버튼 48: 간격 8, 반지름 24 */
+/* 옆 메뉴(반지름 32): 메뉴 줄과 아래 신청 버튼은 판 가장자리에서 16 안쪽 → 반지름 16 */
+.drawer-nav a, .drawer-cta { border-radius: calc(var(--radius-lg) - 16px); }
+/* 원장 카드(반지름 32): 사진은 카드 옆선에서 24 안쪽 → 반지름 8 */
+.profile-photo { border-radius: calc(var(--radius-lg) - 24px); }
