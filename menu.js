@@ -1,10 +1,6 @@
 // 모바일 옆 메뉴, 사진 슬라이드 화살표, 스크롤하면 나타나는 연출.
 document.documentElement.classList.add('js');
 
-// 12월에는 첫 화면 기물에 크리스마스 장식을 씌운다(?xmas 로 미리 보기)
-const xmas = document.querySelector('.stage-art .xmas');
-if (xmas && (new Date().getMonth() === 11 || location.search.includes('xmas'))) xmas.hidden = false;
-
 // 자동 넘김: 마우스를 올리거나 키보드로 들어가 있으면 멈추고, 움직임 줄이기를 켠 사람에게는 하지 않는다
 const autoplay = !matchMedia('(prefers-reduced-motion: reduce)').matches;
 const every = (el, ms, fn) => {
