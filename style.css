@@ -769,7 +769,7 @@ a.icon-btn--sm:hover { color: var(--orange-ink); }
 /* 안쪽 칸이 왕관 모양(마스크), 바깥 칸에 불빛(filter)을 준다. 마스크와 불빛을 한 칸에 주면 불빛이 잘린다 */
 .logo-mark > span { background-color: currentColor; -webkit-mask: url(images/logo-crown.png) center / contain no-repeat; mask: url(images/logo-crown.png) center / contain no-repeat; transition: background-color .35s ease; }
 .logo:hover .logo-mark > span, .logo:focus-visible .logo-mark > span { background-color: var(--orange); }
-.logo:hover .logo-mark, .logo:focus-visible .logo-mark { filter: drop-shadow(0 0 3px rgb(255 140 60 / .9)) drop-shadow(0 0 10px rgb(230 84 22 / .45)); }
+.logo:hover .logo-mark, .logo:focus-visible .logo-mark { filter: drop-shadow(0 0 3px rgb(255 140 60 / .9)) drop-shadow(0 0 6px rgb(255 170 90 / .55)) drop-shadow(0 0 14px rgb(230 84 22 / .28)); } /* 둥근 아이콘 불빛과 같은 세 색 */
 /* 바닥 로고: 왕관을 크게, 글자는 그 아래로 */
 .site-footer .logo { grid-template-columns: auto; justify-items: start; }
 .site-footer .logo-en, .site-footer .logo-ko { grid-column: 1; }
