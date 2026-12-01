@@ -769,8 +769,8 @@ a.icon-btn--sm:hover { color: var(--orange-ink); }
 /* 안쪽 칸이 왕관 모양(마스크), 바깥 칸에 불빛(filter)을 준다. 마스크와 불빛을 한 칸에 주면 불빛이 잘린다 */
 .logo-mark > span { background-color: currentColor; -webkit-mask: url(images/logo-crown.svg?v=2) center / contain no-repeat; mask: url(images/logo-crown.svg?v=2) center / contain no-repeat; transition: background-color .35s ease; }
 /* 전구처럼: 왕관은 따뜻한 흰빛 필라멘트, 빛은 왕관 선을 따라 바로 옆에서만 번지고, 켜질 때 한두 번 깜빡인다 */
-.logo:hover .logo-mark > span, .logo:focus-visible .logo-mark > span { background-color: #fff6e2; }
-.logo:hover .logo-mark, .logo:focus-visible .logo-mark { filter: drop-shadow(0 0 .5px rgb(255 150 60)) drop-shadow(0 0 2px rgb(255 180 90 / .9)) drop-shadow(0 0 6px rgb(255 140 50 / .55)) drop-shadow(0 0 14px rgb(230 84 22 / .3)); animation: bulb-on .7s ease-out; }
+.logo:hover .logo-mark > span, .logo:focus-visible .logo-mark > span, .logo.is-lit .logo-mark > span { background-color: #fff6e2; }
+.logo:hover .logo-mark, .logo:focus-visible .logo-mark, .logo.is-lit .logo-mark { filter: drop-shadow(0 0 .5px rgb(255 150 60)) drop-shadow(0 0 2px rgb(255 180 90 / .9)) drop-shadow(0 0 6px rgb(255 140 50 / .55)) drop-shadow(0 0 14px rgb(230 84 22 / .3)); animation: bulb-on .7s ease-out; }
 @keyframes bulb-on { 0% { opacity: .6; } 12% { opacity: 1; } 22% { opacity: .65; } 38% { opacity: 1; } 52% { opacity: .85; } 100% { opacity: 1; } }
 @media (prefers-reduced-motion: reduce) { .logo-mark { animation: none !important; } }
 /* 바닥 로고: 왕관을 크게, 글자는 그 아래로 */
@@ -785,15 +785,15 @@ a.icon-btn--sm:hover { color: var(--orange-ink); }
 /* 마우스를 올리면 둥근 아이콘에 불이 켜진다: 따뜻한 주황 빛이 안에서 번지고 밖으로 은은하게 퍼진다 */
 .icon-btn, .hub-ico { transition: box-shadow .35s ease, color .35s ease, background-color .35s ease; }
 .icon-btn .icon, .hub-ico .icon { transition: filter .35s ease; }
-:is(.icon-btn:hover, .icon-btn:focus-visible, .class-card:hover > .card-icon, .quotes li:hover .card-icon, tr:hover .icon-btn--sm, .hub-list li:hover .hub-ico):not(.trial-card .icon-btn) {
+:is(.icon-btn:hover, .icon-btn:focus-visible, .class-card:hover > .card-icon, .quotes li:hover .card-icon, tr:hover .icon-btn--sm, .hub-list li:hover .hub-ico, .is-lit > .card-icon, .is-lit .icon-btn--sm, .is-lit .hub-ico):not(.trial-card .icon-btn) {
   color: var(--orange);
   background-color: #fff7ef;
   box-shadow: var(--raise-sm), inset 0 0 12px rgb(255 170 90 / .55), 0 0 22px 6px rgb(230 84 22 / .28);
 }
-:is(.icon-btn:hover, .icon-btn:focus-visible, .class-card:hover > .card-icon, .quotes li:hover .card-icon, tr:hover .icon-btn--sm, .hub-list li:hover .hub-ico):not(.trial-card .icon-btn) .icon {
+:is(.icon-btn:hover, .icon-btn:focus-visible, .class-card:hover > .card-icon, .quotes li:hover .card-icon, tr:hover .icon-btn--sm, .hub-list li:hover .hub-ico, .is-lit > .card-icon, .is-lit .icon-btn--sm, .is-lit .hub-ico):not(.trial-card .icon-btn) .icon {
   filter: drop-shadow(0 0 3px rgb(255 140 60 / .9));
 }
-.trial-card:hover .icon-btn { box-shadow: var(--raise-sm), 0 0 24px 6px rgb(230 84 22 / .4); }
+.trial-card:hover .icon-btn, .trial-card.is-lit .icon-btn { box-shadow: var(--raise-sm), 0 0 24px 6px rgb(230 84 22 / .4); }
 
 /* 동심 모서리: 둥근 판 안에 가까이 든 칸·버튼은 바깥 모서리와 같은 중심을 쓴다.
    안쪽 반지름 = 바깥 반지름 - 간격. 간격이 바깥 반지름만큼 크면 안쪽은 제 모양(알약·원)을 그대로 둔다

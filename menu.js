@@ -108,3 +108,17 @@ if (hub && 'ResizeObserver' in window) {
   new ResizeObserver(draw).observe(hub);
   document.fonts?.ready.then(draw);
 }
+
+// 휴대폰처럼 마우스가 없는 화면: 올려 볼 수 없으니 불 켜지는 효과를 대신 보여 준다.
+// 로고는 처음 열 때 한 번 켜졌다 꺼지고, 둥근 아이콘이 있는 칸은 화면 가운데 줄에 들어오면 켜진다
+if (matchMedia('(hover: none)').matches) {
+  const logo = document.querySelector('.site-header .logo');
+  if (logo) {
+    setTimeout(() => logo.classList.add('is-lit'), 600);
+    setTimeout(() => logo.classList.remove('is-lit'), 3200);
+  }
+  if ('IntersectionObserver' in window) {
+    const lit = new IntersectionObserver((entries) => entries.forEach((e) => e.target.classList.toggle('is-lit', e.isIntersecting)), { rootMargin: '-40% 0px -40% 0px' });
+    document.querySelectorAll('.class-card, .quotes li, tr:has(.icon-btn--sm), .hub-list li').forEach((el) => lit.observe(el));
+  }
+}
