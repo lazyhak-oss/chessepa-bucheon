@@ -765,11 +765,14 @@ a.icon-btn--sm:hover { color: var(--orange-ink); }
 /* 로고: 왕관 마크를 글자 왼쪽에. 그림을 마스크로 써서 글자색·마우스 색을 그대로 따른다 */
 .logo { display: grid; grid-template-columns: auto minmax(0, auto); column-gap: 12px; align-items: center; }
 .logo-en, .logo-ko { grid-column: 2; }
-.logo-mark { grid-row: 1 / 3; width: 72px; aspect-ratio: 333 / 200; display: grid; transition: filter .35s ease; }
+.logo-mark { grid-row: 1 / 3; width: 72px; aspect-ratio: 1418 / 850; display: grid; transition: filter .35s ease; }
 /* 안쪽 칸이 왕관 모양(마스크), 바깥 칸에 불빛(filter)을 준다. 마스크와 불빛을 한 칸에 주면 불빛이 잘린다 */
-.logo-mark > span { background-color: currentColor; -webkit-mask: url(images/logo-crown.png) center / contain no-repeat; mask: url(images/logo-crown.png) center / contain no-repeat; transition: background-color .35s ease; }
-.logo:hover .logo-mark > span, .logo:focus-visible .logo-mark > span { background-color: #ffe0c2; } /* 불 켜진 둥근 아이콘의 바탕처럼 밝은 살구빛 */
-.logo:hover .logo-mark, .logo:focus-visible .logo-mark { filter: drop-shadow(0 0 1.5px rgb(255 140 60 / .95)) drop-shadow(0 0 6px rgb(255 170 90 / .7)) drop-shadow(0 0 14px rgb(230 84 22 / .3)); } /* 둥근 아이콘 불빛과 같은 색 */
+.logo-mark > span { background-color: currentColor; -webkit-mask: url(images/logo-crown.svg) center / contain no-repeat; mask: url(images/logo-crown.svg) center / contain no-repeat; transition: background-color .35s ease; }
+/* 전구처럼: 왕관은 따뜻한 흰빛 필라멘트, 빛은 왕관 선을 따라 바로 옆에서만 번지고, 켜질 때 한두 번 깜빡인다 */
+.logo:hover .logo-mark > span, .logo:focus-visible .logo-mark > span { background-color: #fff6e2; }
+.logo:hover .logo-mark, .logo:focus-visible .logo-mark { filter: drop-shadow(0 0 .5px rgb(255 150 60)) drop-shadow(0 0 2px rgb(255 180 90 / .9)) drop-shadow(0 0 6px rgb(255 140 50 / .55)) drop-shadow(0 0 14px rgb(230 84 22 / .3)); animation: bulb-on .7s ease-out; }
+@keyframes bulb-on { 0% { opacity: .6; } 12% { opacity: 1; } 22% { opacity: .65; } 38% { opacity: 1; } 52% { opacity: .85; } 100% { opacity: 1; } }
+@media (prefers-reduced-motion: reduce) { .logo-mark { animation: none !important; } }
 /* 바닥 로고: 왕관을 크게, 글자는 그 아래로 */
 .site-footer .logo { grid-template-columns: auto; justify-items: start; }
 .site-footer .logo-en, .site-footer .logo-ko { grid-column: 1; }
