@@ -149,8 +149,17 @@
       const past = thisMonth.every((c) => c.date < today);
       box.textContent = `${past ? '이번 달 클럽데이(종료)' : '이번 달 클럽데이'}: ${thisMonth.map(label).join(', ')}`;
       if (past && upcoming.length) box.textContent += ` · 다음: ${label(upcoming[0])}`;
-    } else if (upcoming.length) {
-      box.textContent = `다음 클럽데이: ${label(upcoming[0])}`;
+    } else {
+      // 클럽데이는 매월 셋째 일요일. 그날 다른 행사가 잡혀 있으면 대체 안내를 띄운다
+      const d1 = new Date(today.slice(0, 7) + '-01T00:00:00Z').getUTCDay();
+      const third = `${today.slice(0, 7)}-${String(1 + ((7 - d1) % 7) + 14).padStart(2, '0')}`;
+      const swap = (data.events || []).find((e) => e.date === third && !e.name.includes('보강'));
+      if (swap) {
+        box.textContent = `이번 달 클럽데이는 ${label({ date: swap.date })} ${swap.name} 행사로 대체됩니다.`;
+        if (upcoming.length) box.textContent += ` · 다음: ${label(upcoming[0])}`;
+      } else if (upcoming.length) {
+        box.textContent = `다음 클럽데이: ${label(upcoming[0])}`;
+      }
     }
   }
 })();
