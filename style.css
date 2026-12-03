@@ -830,6 +830,12 @@ a.icon-btn--sm:hover { color: var(--orange-ink); }
   .header-bar .logo { column-gap: 10px; }
 }
 
+/* 바닥 큰 로고만 새 세트(logo-rev.3): 왕관 아래 THE CHESS EPA. 글자 크기·간격은 원본 SVG 비율(왕관 폭 1418에 글자 150, 사이 30). 맨 위 로고는 그대로 */
+.site-footer .logo { --logo-w: 260px; }
+.site-footer .logo-mark { width: var(--logo-w); margin-bottom: 0; }
+.site-footer .logo .logo-en { font-size: calc(var(--logo-w) * .1058); line-height: 1; letter-spacing: 0; text-transform: uppercase; margin-top: calc(var(--logo-w) * .03); }
+.site-footer .logo-ko { margin-top: 8px; font-size: 17px; }
+
 /* EPA 3단계: 큰 글자 대신 로고 왕관. 그 단계의 글자(E·P·A)만 주황으로 불이 켜지고 나머지는 옅은 회색 */
 .epa-crown { position: relative; margin: 0 0 24px; width: 260px; color: #c9cace; }
 .epa-crown svg { display: block; width: 100%; height: auto; overflow: visible; }
