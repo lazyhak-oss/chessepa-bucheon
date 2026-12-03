@@ -847,12 +847,12 @@ a.icon-btn--sm:hover { color: var(--orange-ink); }
 .epa-crown use { transition: color .35s ease, filter .35s ease; }
 .epa-crown[data-step="e"] use:nth-of-type(1),
 .epa-crown[data-step="p"] use:nth-of-type(2),
-.epa-crown[data-step="a"] use:nth-of-type(3) { color: #ec6a33; }
+.epa-crown[data-step="a"] use:nth-of-type(3) { color: #f07d48; filter: drop-shadow(0 0 16px rgb(255 140 80 / .75)) drop-shadow(0 0 45px rgb(240 120 60 / .35)); } /* 빛은 글자 가장자리 가까이 진하게. 왕관 안쪽 단위라 화면에선 약 1/5 크기(16 → 약 3px) */
 /* 그 글자 뒤 바탕에 은은한 주황빛(글자마다 자리만 다르게) */
 .epa-crown { isolation: isolate; --hx: 30%; }
 .epa-crown[data-step="p"] { --hx: 50%; }
 .epa-crown[data-step="a"] { --hx: 69%; }
-.epa-crown::before { content: ""; position: absolute; inset: -18% -12%; z-index: -1; pointer-events: none; background: radial-gradient(ellipse 34% 48% at var(--hx) 55%, rgb(236 106 51 / .2), rgb(236 106 51 / .07) 55%, transparent 100%); }
+.epa-crown::before { content: ""; position: absolute; inset: -18% -12%; z-index: -1; pointer-events: none; background: radial-gradient(ellipse 34% 48% at var(--hx) 55%, rgb(236 106 51 / .14), rgb(236 106 51 / .05) 55%, transparent 100%); }
 @media (max-width: 768px) { .epa-crown { width: 200px; } }
 /* 수업 상세 페이지 첫 화면의 핵심 정보(주기·수업료·체험) */
 .hero-facts { display: flex; flex-wrap: wrap; gap: 12px 32px; margin: -16px 0 36px; }
