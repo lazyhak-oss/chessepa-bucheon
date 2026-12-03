@@ -835,6 +835,10 @@ a.icon-btn--sm:hover { color: var(--orange-ink); }
 .site-footer .logo-mark { width: var(--logo-w); margin-bottom: 0; }
 .site-footer .logo .logo-en { font-size: calc(var(--logo-w) * .1058); line-height: 1; letter-spacing: 0; text-transform: uppercase; margin-top: calc(var(--logo-w) * .03); }
 .site-footer .logo-ko { margin-top: 8px; font-size: 17px; }
+/* 휴대폰·세로로 세운 보드: 바닥 로고와 주소를 한 줄 전체로 펼쳐 화면 가운데에 */
+@media (max-width: 768px), (orientation: portrait) {
+  .site-footer > .container > div:first-child { grid-column: 1 / -1; display: flex; flex-direction: column; align-items: center; text-align: center; }
+}
 
 /* EPA 3단계: 큰 글자 대신 로고 왕관. 그 단계의 글자(E·P·A)만 주황으로 불이 켜지고 나머지는 옅은 회색 */
 .epa-crown { position: relative; margin: 0 0 24px; width: 260px; color: #c9cace; }
