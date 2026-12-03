@@ -838,3 +838,8 @@ a.icon-btn--sm:hover { color: var(--orange-ink); }
 .epa-crown[data-step="p"] use:nth-of-type(2),
 .epa-crown[data-step="a"] use:nth-of-type(3) { color: var(--orange); filter: drop-shadow(0 0 6px rgb(255 140 50 / .35)); }
 @media (max-width: 768px) { .epa-crown { width: 200px; } }
+/* 수업 상세 페이지 첫 화면의 핵심 정보(주기·수업료·체험) */
+.hero-facts { display: flex; flex-wrap: wrap; gap: 12px 32px; margin: -16px 0 36px; }
+.hero-facts div { display: grid; gap: 2px; }
+.hero-facts dt { font-size: 14px; color: var(--grey); }
+.hero-facts dd { margin: 0; font-size: 18px; font-weight: 600; }
