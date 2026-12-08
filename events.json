@@ -1,5 +1,5 @@
 {
- "updated": "2026-12-07",
+ "updated": "2026-12-08",
  "source": "https://www.chessqueen.kr/",
  "events": [
   {
@@ -51,6 +51,26 @@
    "target": "레이팅 2400 미만",
    "deadline": "",
    "url": "https://www.chessqueen.kr/41f27f52-bbd5-81a3-9ce5-ed066e94973e"
+  },
+  {
+   "start": "2027-01-10",
+   "end": "2027-01-10",
+   "region": "경기",
+   "kind": "스탠다드",
+   "name": "BGM 스탠다드 토너먼트 U1800",
+   "target": "FIDE ID 보유 · 스탠다드 레이팅 1800 미만 또는 미보유",
+   "deadline": "2027-01-03",
+   "url": "https://www.chessqueen.kr/42f27f52-bbd5-81a2-a285-ec8c24c3105b"
+  },
+  {
+   "start": "2027-01-23",
+   "end": "2027-01-24",
+   "region": "서울",
+   "kind": "스탠다드",
+   "name": "제45회 LSH FIDE 레이팅 대회",
+   "target": "레이팅 1800 미만 · 2일 참가 우선",
+   "deadline": "",
+   "url": "https://www.chessqueen.kr/43027f52-bbd5-81df-89eb-c29197348154"
   }
  ]
 }
