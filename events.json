@@ -1,5 +1,5 @@
 {
- "updated": "2026-12-09",
+ "updated": "2026-12-10",
  "source": "https://www.chessqueen.kr/",
  "events": [
   {
@@ -21,16 +21,6 @@
    "target": "유치부·초등부·중고등부 · 타 대회 챔피언 및 순위 입상자 참가 불가",
    "deadline": "2026-12-13",
    "url": "https://www.chessqueen.kr/40527f52-bbd5-81fa-93b9-e5e4ee0d50d6"
-  },
-  {
-   "start": "2026-12-20",
-   "end": "2026-12-20",
-   "region": "경기",
-   "kind": "래피드",
-   "name": "제4회 전국 체스연맹 회장배 올림피아드",
-   "target": "유치부 · 초등부 · 일반부(중·고등·일반 포함)",
-   "deadline": "2026-12-10",
-   "url": "https://www.chessqueen.kr/3fd27f52-bbd5-8146-89b6-c039fba42fac"
   },
   {
    "start": "2026-12-26",
@@ -81,6 +71,16 @@
    "target": "레이팅 1800 미만 · 2일 참가 우선",
    "deadline": "",
    "url": "https://www.chessqueen.kr/43027f52-bbd5-81df-89eb-c29197348154"
+  },
+  {
+   "start": "2027-01-30",
+   "end": "2027-01-30",
+   "region": "경기",
+   "kind": "래피드",
+   "name": "챌린저스 래피드 체스 챔피언십",
+   "target": "1위 입상 경력 없는 초급 선수 · 연령별 경기",
+   "deadline": "2027-01-28",
+   "url": "https://www.chessqueen.kr/43227f52-bbd5-8141-b852-d4b7b0d50749"
   }
  ]
 }
