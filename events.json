@@ -1,5 +1,5 @@
 {
- "updated": "2026-12-10",
+ "updated": "2026-12-11",
  "source": "https://www.chessqueen.kr/",
  "events": [
   {
@@ -71,16 +71,6 @@
    "target": "레이팅 1800 미만 · 2일 참가 우선",
    "deadline": "",
    "url": "https://www.chessqueen.kr/43027f52-bbd5-81df-89eb-c29197348154"
-  },
-  {
-   "start": "2027-01-30",
-   "end": "2027-01-30",
-   "region": "경기",
-   "kind": "래피드",
-   "name": "챌린저스 래피드 체스 챔피언십",
-   "target": "1위 입상 경력 없는 초급 선수 · 연령별 경기",
-   "deadline": "2027-01-28",
-   "url": "https://www.chessqueen.kr/43227f52-bbd5-8141-b852-d4b7b0d50749"
   }
  ]
 }
