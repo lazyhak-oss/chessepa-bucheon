@@ -1,5 +1,5 @@
 {
- "updated": "2026-12-11",
+ "updated": "2026-12-12",
  "source": "https://www.chessqueen.kr/",
  "events": [
   {
@@ -61,6 +61,16 @@
    "target": "FIDE ID 보유 · 스탠다드 레이팅 1800 미만 또는 미보유",
    "deadline": "2027-01-03",
    "url": "https://www.chessqueen.kr/42f27f52-bbd5-81a2-a285-ec8c24c3105b"
+  },
+  {
+   "start": "2027-01-19",
+   "end": "2027-01-22",
+   "region": "경기",
+   "kind": "스탠다드",
+   "name": "2027년 상반기 유소년 국가대표 선발전",
+   "target": "",
+   "deadline": "2027-01-12",
+   "url": "https://www.chessqueen.kr/41b27f52-bbd5-8102-ad2d-e8099ad91a94"
   },
   {
    "start": "2027-01-23",
