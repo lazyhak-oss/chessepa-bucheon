@@ -1,5 +1,5 @@
 {
- "updated": "2026-12-13",
+ "updated": "2026-12-14",
  "source": "https://www.chessqueen.kr/",
  "events": [
   {
@@ -11,16 +11,6 @@
    "target": "FIDE ID 필수 · 최대 56명(레이팅 미보유 최대 14명) · 1일 참가 가능",
    "deadline": "",
    "url": "https://www.chessqueen.kr/42727f52-bbd5-81c1-9bd4-f7e68dfc22aa"
-  },
-  {
-   "start": "2026-12-20",
-   "end": "2026-12-20",
-   "region": "경기",
-   "kind": "래피드",
-   "name": "2026 용인특례시체스연맹 클럽리그 대회(5차) · 왕중왕전",
-   "target": "유치부·초등부·중고등부 · 타 대회 챔피언 및 순위 입상자 참가 불가",
-   "deadline": "2026-12-13",
-   "url": "https://www.chessqueen.kr/40527f52-bbd5-81fa-93b9-e5e4ee0d50d6"
   },
   {
    "start": "2026-12-26",
@@ -81,6 +71,26 @@
    "target": "레이팅 1800 미만 · 2일 참가 우선",
    "deadline": "",
    "url": "https://www.chessqueen.kr/43027f52-bbd5-81df-89eb-c29197348154"
+  },
+  {
+   "start": "2027-01-30",
+   "end": "2027-01-30",
+   "region": "경기",
+   "kind": "래피드",
+   "name": "위너스 래피드 체스 챔피언십",
+   "target": "연령 통합 · 내셔널 레이팅 1400 미만 · 세부 참가 자격 확인",
+   "deadline": "2027-01-28",
+   "url": "https://www.chessqueen.kr/43227f52-bbd5-81b2-835f-d9939b519600"
+  },
+  {
+   "start": "2027-01-30",
+   "end": "2027-01-30",
+   "region": "경기",
+   "kind": "래피드",
+   "name": "챌린저스 래피드 체스 챔피언십",
+   "target": "1위 입상 경력 없는 초급 선수 · 연령별 경기",
+   "deadline": "2027-01-28",
+   "url": "https://www.chessqueen.kr/43227f52-bbd5-8141-b852-d4b7b0d50749"
   }
  ]
 }
