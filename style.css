@@ -392,7 +392,7 @@ body { font-synthesis-weight: none; }
 /* 사진 슬라이드: 옆으로 밀어 넘기고, 둥근 화살표로도 넘긴다 */
 .slider-track {
   display: grid; grid-auto-flow: column; grid-auto-columns: min(520px, 85%); gap: var(--space-32);
-  overflow-x: auto; scroll-snap-type: x mandatory; scrollbar-width: none;
+  overflow-x: auto; scroll-snap-type: x mandatory; scroll-padding-inline: 24px; scrollbar-width: none;
   padding: 24px; margin: -24px; /* 그림자가 잘리지 않게 */
 }
 .slider-track::-webkit-scrollbar { display: none; }
@@ -859,3 +859,10 @@ a.icon-btn--sm:hover { color: var(--orange-ink); }
 .hero-facts div { display: grid; gap: 2px; }
 .hero-facts dt { font-size: 14px; color: var(--grey); }
 .hero-facts dd { margin: 0; font-size: 18px; font-weight: 600; }
+
+/* 지도자 과정 수강 후기(인스타 카드 1080×1350): 세로 카드라 한 칸을 좁게, 글이 있어 자동으로 넘기지 않는다(data-manual) */
+.review-track { grid-auto-columns: min(400px, 82%); }
+.review-slide { display: block; border-radius: var(--radius-lg); overflow: hidden; box-shadow: var(--raise); }
+.review-slide, .review-slide img { width: 100%; height: auto; aspect-ratio: 4 / 5; }
+.review-slide img { display: block; }
+a.review-slide:focus-visible { outline: 3px solid var(--orange); outline-offset: 4px; }

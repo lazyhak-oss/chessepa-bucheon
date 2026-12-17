@@ -18,7 +18,7 @@ document.querySelectorAll('.slider').forEach((slider) => {
     else track.scrollBy({ left: dir * step, behavior: 'smooth' });
   };
   slider.querySelectorAll('[data-dir]').forEach((btn) => btn.addEventListener('click', () => move(+btn.dataset.dir)));
-  every(slider, 3500, () => move(1));
+  if (!slider.hasAttribute('data-manual')) every(slider, 3500, () => move(1));
 });
 
 // 한 칸에 사진 여러 장(data-slides): 4.5초마다 다음 사진으로 서서히 바뀐다
