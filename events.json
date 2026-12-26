@@ -1,17 +1,7 @@
 {
- "updated": "2026-12-25",
+ "updated": "2026-12-26",
  "source": "https://www.chessqueen.kr/",
  "events": [
-  {
-   "start": "2026-12-26",
-   "end": "2026-12-27",
-   "region": "경기",
-   "kind": "스탠다드",
-   "name": "비아 U1800 12월 FIDE 스탠다드 레이팅 대회",
-   "target": "FIDE ID 보유 · 스탠다드 레이팅 미보유 또는 1800 미만",
-   "deadline": "2026-12-25",
-   "url": "https://www.chessqueen.kr/42427f52-bbd5-810f-b66e-db2a6c2599a2"
-  },
   {
    "start": "2027-01-02",
    "end": "2027-01-03",
@@ -91,6 +81,16 @@
    "target": "1위 입상 경력 없는 초급 선수 · 연령별 경기",
    "deadline": "2027-01-28",
    "url": "https://www.chessqueen.kr/43227f52-bbd5-8141-b852-d4b7b0d50749"
+  },
+  {
+   "start": "2027-01-30",
+   "end": "2027-01-30",
+   "region": "경기",
+   "kind": "래피드",
+   "name": "최강 래피드 체스 챔피언십",
+   "target": "초등 저학년(1~3학년) · 초등 고학년(4~6학년) · 오픈",
+   "deadline": "2027-01-28",
+   "url": "https://www.chessqueen.kr/43227f52-bbd5-81ae-9fd7-c5abb51e4fb4"
   }
  ]
 }
