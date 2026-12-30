@@ -866,3 +866,7 @@ a.icon-btn--sm:hover { color: var(--orange-ink); }
 .review-slide, .review-slide img { width: 100%; height: auto; aspect-ratio: 4 / 5; }
 .review-slide img { display: block; }
 a.review-slide:focus-visible { outline: 3px solid var(--orange); outline-offset: 4px; }
+
+/* 리포트 카드의 예시 이미지: 눌린 액자 안에 A4 한 장 */
+.report-shot { margin-top: auto; padding: 12px; border-radius: 20px; background: var(--base); box-shadow: var(--press); }
+.report-shot img { display: block; width: 100%; height: auto; border-radius: 8px; }
